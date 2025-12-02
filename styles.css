@@ -1,0 +1,115 @@
+
+body {
+  font-family: "Fjalla One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  background-color: rgb(17, 17, 124);
+  color: aliceblue;
+}
+h1, footer, header {
+  padding: 2.5%;
+  background-color: red;
+  display: flex;
+  align-items: center;
+  font-family:"Fjalla One", sans-serif;
+  font-weight: 400;
+  color: blue;
+  justify-content: space-between;
+}
+
+a {
+  color: aliceblue;
+}
+
+ul {
+    padding: 2%;
+    line-height: 1.5em;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.images {
+ text-align: center;
+ 
+}
+
+
+.left {
+    padding: 2%;
+    line-height: 1.5em;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-around;
+    
+}
+
+.center {
+    padding: 2%;
+    line-height: 1.5em;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-around;
+   
+}
+
+.right {
+    padding: 2%;
+    line-height: 1.5em;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-around;
+}
+
+article {
+    margin: 3%;
+    line-height: 1.5em;
+    width: 35vw;
+}
+
+article p {
+  padding-bottom: 1%;
+
+}
+
+main {
+  display: flex;
+}
+
+.bottom {
+margin: 3%;
+line-height: 1.5em;
+width: 35vw;
+display: flex;
+flex-direction: column;
+width: 35vw;
+}
+
+@media (max-width: 1000px) {
+  body {
+    background-color: blue;
+  }
+
+  .left {
+    width: 88vw;
+    padding: 1.5;
+  }
+   header, footer {
+        flex-direction: column;
+    }
+     
+}
+@media (max-width: 500px) {
+  body {
+    background-color: rgb(15, 15, 94);
+  }
+
+  .left {
+    width: 50vw;
+    padding: 1.5;
+  }
+   header, footer {
+        flex-direction: column;
+    }
+     
+}
